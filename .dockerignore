@@ -1,0 +1,8 @@
+.git
+.github
+.vscode
+*.code-workspace
+Dockerfile
+.dockerignore
+.gitignore
+README.md
